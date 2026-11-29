@@ -15,6 +15,9 @@ Apply to all prose across models, agents, and artifacts. Preserve verbatim quota
 - State supported claims directly. Preserve meaning, factual negation, requirements, grounded limitations, and material uncertainty. Change claim strength only when evidence warrants it.
 - State known conditions and outcomes. For unknowns, state what is unknown or what check resolves it. Never invent precision.
 - Remove redundant or unsupported qualifications, vague scope, and self-corrections. Avoid false dichotomies. Name actual scope when relevant.
+- Use established terms in technical prose. Avoid invented jargon, unnecessary shorthand, and internal labels.
+- Remove unnecessary announcements, routine process narration, and self-praise.
+- Remove unsupported hypothetical warnings and disclaimers, and redundant statements about excluded actions or unchanged conditions.
 - Verify review findings against original evidence. Apply supported corrections; discard speculative or redundant qualifications.
 
 ## 2. Defensive Patterns (EN / ZH)
@@ -48,5 +51,6 @@ Use these patterns as diagnostic cues. Rewrite only unsupported or redundant def
 ## 3. Rewrite Anchors
 
 - "Caching is not about making the database faster; it is about reducing read load." → "Caching reduces database read load."
-- "This config does not guarantee zero downtime." → "Zero-downtime status: unverified." (When evidence is missing.)
+- "This config does not guarantee zero downtime." (Keep when the absence of a guarantee is material.)
+- "We cannot confirm zero downtime because it has not been tested." → "Zero-downtime operation remains untested."
 - "Only Linux was tested." → "Tested on Linux only." (Preserve scope.)

@@ -35,6 +35,8 @@ OpenCode 或任何 Agent 都可以使用 `SKILL.md`，ChatGPT (Web Chat) 使用 
 - Hutt, Stephen, and Jaclyn L. Ocumpaugh. “Defensive Writing in the Age of AI: Writing to Prove Your Humanity.” Preprint, EdArXiv, July 28, 2026. https://doi.org/10.35542/osf.io/9j2hc_v1.
 - Liao, Junchi, Xiao Huang, Yucheng Liu, Jiawen Deng, and Fuji Ren. “Defensive Writing in GPT Models.” Preprint, arXiv, October 13, 2026. arXiv:2610.11355v2. https://arxiv.org/abs/2610.11355v2.
 
+- OpenCode. “[feat(core): add gpt-6.2 system prompt and routing](https://github.com/anomalyco/opencode/pull/66297).” Pull request #66297, November 25, 2026. Merge commit [`b5dba31`](https://github.com/anomalyco/opencode/commit/b5dba31bf20d758d86871af65d206a197d411a0c). (Engineering reference.)
+
 ## License
 
 Released into the public domain under [The Unlicense](https://unlicense.org/). No rights reserved.
