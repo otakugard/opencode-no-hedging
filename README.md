@@ -17,6 +17,12 @@ OpenCode or any other agent can use `SKILL.md`. ChatGPT (Web Chat) uses `Custom-
 
 **Human review comes first.** Read every text aloud and revise it for natural flow. The human author retains control of expression and final judgment. No AI component can replace human review or reading aloud.
 
+### Install in Codex / ChatGPT desktop
+
+Open **Customize → Plugins → Add → Add plugin marketplace**. Enter `https://github.com/otakugard/opencode-no-hedging.git` as Source, `main` as Git ref, and leave Sparse paths empty. Add the marketplace and install **No Hedging**. Refresh the marketplace to get updates, or run `codex plugin marketplace upgrade opencode-no-hedging`.
+
+Use the No Hedging skill in a new conversation when you want to apply its writing rules.
+
 ## 中文
 
 减少中英文防御性写作，保留证据、原意、必要的不确定性与作者文风。技术文本采用 ASD-STE100 原则。
@@ -29,6 +35,18 @@ OpenCode or any other agent can use `SKILL.md`. ChatGPT (Web Chat) uses `Custom-
 OpenCode 或任何 Agent 都可以使用 `SKILL.md`，ChatGPT (Web Chat) 使用 `Custom-Instructions-ChatGPT-Web`。
 
 **人工审阅优先。** 每篇文本都应由人亲自朗读，修改至自然通顺。表达的自主权与最终判断归于作者。任何 AI 组件都无法替代人工审阅与朗读。
+
+### 在 Codex / ChatGPT 桌面应用中安装
+
+打开 **Customize → Plugins → Add → Add plugin marketplace**。Source 填入 `https://github.com/otakugard/opencode-no-hedging.git`，Git ref 填入 `main`，Sparse paths 留空。添加 marketplace 后安装 **No Hedging**。更新时刷新 marketplace，或运行 `codex plugin marketplace upgrade opencode-no-hedging`。
+
+在新对话中调用 No Hedging Skill，以应用其写作规则。
+
+## Plugin maintenance / 插件维护
+
+The root `SKILL.md` is the canonical source. After editing it, copy it to `plugins/no-hedging/skills/no-hedging/SKILL.md` and increment the plugin manifest version in the same commit. Verify that both files match with `cmp SKILL.md plugins/no-hedging/skills/no-hedging/SKILL.md`.
+
+根目录 `SKILL.md` 为唯一规范来源。每次修改时，同步插件内的副本并更新插件版本号；用上述 `cmp` 命令核对两份文件。
 
 ## References
 

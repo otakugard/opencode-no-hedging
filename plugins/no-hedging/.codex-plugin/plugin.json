@@ -1,0 +1,19 @@
+{
+  "name": "no-hedging",
+  "version": "1.0.0",
+  "description": "Reduce defensive writing while preserving evidence, meaning, necessary uncertainty, and authorial voice.",
+  "author": {
+    "name": "otakugard",
+    "url": "https://github.com/otakugard"
+  },
+  "homepage": "https://github.com/otakugard/opencode-no-hedging",
+  "repository": "https://github.com/otakugard/opencode-no-hedging",
+  "license": "Unlicense",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "No Hedging",
+    "shortDescription": "Reduce unnecessary defensive writing.",
+    "developerName": "otakugard",
+    "category": "Productivity"
+  }
+}
