@@ -1,9 +1,9 @@
 {
   "name": "no-hedging",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reduce defensive writing while preserving evidence, meaning, necessary uncertainty, and authorial voice.",
   "author": {
-    "name": "otakugard",
+    "name": "Otakugard",
     "url": "https://github.com/otakugard"
   },
   "homepage": "https://github.com/otakugard/opencode-no-hedging",
@@ -12,8 +12,15 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "No Hedging",
-    "shortDescription": "Reduce unnecessary defensive writing.",
-    "developerName": "otakugard",
-    "category": "Productivity"
+    "shortDescription": "Reduce defensive writing",
+    "developerName": "Otakugard",
+    "category": "Productivity",
+    "longDescription": "Reduce unsupported or redundant defensive wording in English and Chinese prose. Use it for agent feedback, reviews, technical documentation, and AI-assisted writing while preserving evidence, meaning, necessary uncertainty, and authorial voice.",
+    "capabilities": [
+      "Revise defensive prose",
+      "Preserve evidence and uncertainty"
+    ],
+    "composerIcon": "./assets/icon.webp",
+    "logo": "./assets/icon.webp"
   }
 }
