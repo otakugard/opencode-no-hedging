@@ -21,6 +21,7 @@
       "Preserve evidence and uncertainty"
     ],
     "composerIcon": "./assets/icon.webp",
-    "logo": "./assets/icon.webp"
+    "logo": "./assets/icon.webp",
+    "websiteURL": "https://github.com/otakugard/opencode-no-hedging"
   }
 }
