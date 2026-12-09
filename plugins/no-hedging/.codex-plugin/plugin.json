@@ -1,6 +1,6 @@
 {
   "name": "no-hedging",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Reduce defensive writing while preserving evidence, meaning, necessary uncertainty, and authorial voice.",
   "author": {
     "name": "Otakugard",
@@ -21,6 +21,11 @@
       "Preserve evidence and uncertainty"
     ],
     "composerIcon": "./assets/icon.webp",
-    "logo": "./assets/icon.webp"
+    "logo": "./assets/icon.webp",
+    "defaultPrompt": [
+      "Rewrite this text to remove defensive wording while preserving meaning and voice.",
+      "Audit this technical report for unsupported hedging. Preserve evidence and material uncertainty.",
+      "Revise this agent feedback into direct, evidence-based language."
+    ]
   }
 }
