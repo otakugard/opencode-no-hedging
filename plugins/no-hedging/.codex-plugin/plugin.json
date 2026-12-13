@@ -1,7 +1,7 @@
 {
   "name": "no-hedging",
-  "version": "1.0.2",
-  "description": "Reduce defensive writing while preserving evidence, meaning, necessary uncertainty, and authorial voice.",
+  "version": "1.1.0",
+  "description": "Reduce unnecessary defensive writing and execution behavior. Preserve semantic fidelity, evidence, meaning, uncertainty, authorial voice, and authorized task completion.",
   "author": {
     "name": "Otakugard",
     "url": "https://github.com/otakugard"
@@ -12,20 +12,22 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "No Hedging",
-    "shortDescription": "Reduce defensive writing",
+    "shortDescription": "Clear writing and reliable execution",
     "developerName": "Otakugard",
     "category": "Productivity",
-    "longDescription": "Reduce unsupported or redundant defensive wording in English and Chinese prose. Use it for agent feedback, reviews, technical documentation, and AI-assisted writing while preserving evidence, meaning, necessary uncertainty, and authorial voice.",
+    "longDescription": "Reduce defensive wording, redundant reports, unclear jargon, redundant confirmation, goal substitution, and premature or false completion. Preserve intended outcomes, evidence, meaning, constraints, uncertainty, and authorial voice.",
     "capabilities": [
-      "Revise defensive prose",
-      "Preserve evidence and uncertainty"
+      "Revise defensive and formulaic prose",
+      "Preserve evidence and semantic fidelity",
+      "Reduce unnecessary confirmation and investigation",
+      "Support authorized task completion"
     ],
     "composerIcon": "./assets/icon.webp",
     "logo": "./assets/icon.webp",
     "defaultPrompt": [
-      "Rewrite this text to remove defensive wording while preserving meaning and voice.",
-      "Audit this technical report for unsupported hedging. Preserve evidence and material uncertainty.",
-      "Revise this agent feedback into direct, evidence-based language."
+      "Rewrite this text in plain language. Preserve meaning, voice, and material uncertainty.",
+      "Audit this result against the original request. Preserve the intended outcome and constraints.",
+      "Complete the authorized task. Avoid redundant confirmation, investigation, and false completion."
     ]
   }
 }
