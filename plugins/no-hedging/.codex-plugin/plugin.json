@@ -1,6 +1,6 @@
 {
   "name": "no-hedging",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Reduce unnecessary defensive writing and execution behavior. Preserve semantic fidelity, evidence, meaning, uncertainty, authorial voice, and authorized task completion.",
   "author": {
     "name": "Otakugard",
