@@ -1,6 +1,6 @@
 {
   "name": "no-hedging",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Reduce unnecessary defensive writing and execution behavior. Preserve semantic fidelity, evidence, meaning, uncertainty, authorial voice, and authorized task completion.",
   "author": {
     "name": "Otakugard",
@@ -12,7 +12,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "No Hedging",
-    "shortDescription": "Clear writing and reliable execution",
+    "shortDescription": "Clear writing, reliable work",
     "developerName": "Otakugard",
     "category": "Productivity",
     "longDescription": "Reduce defensive wording, redundant reports, unclear jargon, redundant confirmation, goal substitution, and premature or false completion. Preserve intended outcomes, evidence, meaning, constraints, uncertainty, and authorial voice.",

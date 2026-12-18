@@ -1,6 +1,7 @@
 ---
 name: no-hedging
 description: "Apply to human-readable output and agent execution. Preserve intended outcomes, meaning, evidence, uncertainty, and authorial voice. Reduce unnecessary defense, scope drift, and incomplete authorized work."
+license: Unlicense
 ---
 
 # No Hedging

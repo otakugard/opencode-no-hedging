@@ -52,3 +52,54 @@ The main skill directly carries every essential behavior. References elaborate c
 ## Verification limits
 
 The document comparison and local checks establish static coverage, not observed model adherence. Full bidirectional behavior parity and integration with actual installed skills require the release checks in the execution plan. The proposed overlay preserves the existing assets by reference; their bytes and live installation were not tested here. Bibliographic access gaps are recorded in bibliography.md. A–H experiments and cross-model comparisons have not been run. These are separate from static text acceptance.
+
+## Alignment audit — 2026-12-19
+
+Scope: one-to-one repository alignment for No Hedging at baseline `ba0a1f76815b11e574fc4e762d06be660cb67ab0`. This section records the canonical artifact map, rule dispositions, cross-domain boundary checks, and verification limits for the alignment change. The historical audit above is retained without edits. Domain rules and research conclusions do not change.
+
+### Canonical artifact mapping
+
+| Canonical category | No Hedging artifact | State | Evidence |
+| --- | --- | --- | --- |
+| `README.md` | `README.md`: English and 中文 chapters, installation, plugin maintenance, References with four APA 7 categories, License, root icon path, bilingual verify mention | Aligned | `tests/verify.py` checks chapter and category order and relative links; existing References content retained. |
+| `SKILL.md` | `SKILL.md`: eight-section order, A–J EN/ZH cues, rewrite anchors, final check; added `license: Unlicense` | Aligned | 10564 bytes; rule text unchanged; frontmatter, heading, and A–J checks pass. |
+| `references/` | `defensive-patterns.md`, `defensive-execution.md`, `jargon.md`, `semantic-fidelity.md` | Aligned | Four non-empty references; unchanged bytes; linked from SKILL and README; packaged copies byte-identical. |
+| `docs/bibliography.md` | Canonical bibliography with APA 7 entries, source status, and gaps | Aligned | Content unchanged; researcher-02 check found no No Hedging conclusion or gap change. |
+| `docs/research-findings.md` | Established findings, limits, and unresolved questions | Aligned | Content unchanged; researcher-02 check found no No Hedging conclusion or gap change. |
+| `docs/experimental-design.md` | Proposed A–H experiments, metrics, and artifacts | Aligned | Content unchanged; all experiments remain proposed and NOT RUN. |
+| `docs/semantic-audit.md` | Historical audit plus this alignment-audit section | Aligned | Historical sections retained; canonical mapping and dispositions recorded here. |
+| `docs/local-verification.md` | Updated static verification record | Aligned | Records exact command, exit 0, output, 10564 bytes, 1496 Web characters, 4 references, 30 cases, icon/JSON/link/parity results, and NOT RUN runtime/model checks. |
+| Marketplace metadata | `.agents/plugins/marketplace.json` | Aligned | JSON parses; local source `./plugins/no-hedging` resolves; policy and category fields unchanged. |
+| Packaged Skill and plugin manifest | `.agents/skills/no-hedging`, `plugins/no-hedging/skills/no-hedging`, plugin manifest, plugin LICENSE, root and plugin icons | Aligned | Packaged SKILL and four references byte-identical to root; plugin version `1.2.0`; shortDescription 28 characters; 3 `defaultPrompt` entries; LICENSE parity; original icon bytes match root and plugin. |
+| Static verification and behavioral test contracts | `tests/verify.py` and `tests/cases.md` | Aligned | Static checks pass; 30 contiguous H01–H30 cases with NOT RUN status and `## Compare outcomes`; no No Overconfident cases copied. |
+
+### Dispositions
+
+| ID | Area or rule | Disposition | Canonical owner or destination | Evidence |
+| --- | --- | --- | --- | --- |
+| D01 | Existing rule ownership and rule text in `SKILL.md` and four references | KEEP | `SKILL.md`; `references/*.md` | Historical rule-ownership table above; `tests/verify.py`; rule text unchanged except added license metadata. |
+| D02 | README structure, References/APA 7 content, and bibliography/research conclusions | KEEP | `README.md`; `docs/bibliography.md`; `docs/research-findings.md`; `docs/experimental-design.md` | README chapter checks and link resolution; researcher-02 check found no No Hedging conclusion or gap change. |
+| D03 | Historical semantic-audit record | KEEP | `docs/semantic-audit.md` (sections above this heading) | Historical content retained without edits. |
+| D04 | Manual local-verification claims and limits | MERGE | `docs/local-verification.md`; `tests/verify.py` | One current static record with exact command, measured values, and NOT RUN limits; automated checks cover the claims. |
+| D05 | Stale SKILL size claim in local verification | DELETE | `docs/local-verification.md` | Replaced by measured 10564 UTF-8 bytes; inaccurate claim removed. |
+| D06 | SKILL frontmatter license metadata | ADD | `SKILL.md` frontmatter `license: Unlicense` | Matches No Overconfident metadata; YAML check passes; behavior unchanged. |
+| D07 | Root icon copy and `.agents/skills/no-hedging` packaged copy | ADD | `assets/icon.webp`; `.agents/skills/no-hedging/` | Byte parity with plugin icon and root skill/references; icon SHA-256 `97d8fbff4b08fefefa840a1f97ef739831a57378b64dd8dc9f6bc28a3bbe0bf2` preserved. |
+| D08 | Plugin manifest metadata update | ADD | `plugins/no-hedging/.codex-plugin/plugin.json` | Version 1.2.0; shortDescription `Clear writing, reliable work` (28 characters); 3 `defaultPrompt` entries kept; JSON and path checks pass. |
+| D09 | README bilingual maintenance mention of static verification | MERGE | `README.md` English and 中文 plugin maintenance sections | Concise verify command and local-verification link added in both languages; links resolve. |
+| D10 | Static verification and behavioral test contract | ADD | `tests/verify.py`; `tests/cases.md` | Static script passes with development dependencies; 30 contiguous H01–H30 cases, NOT RUN, `## Compare outcomes`. |
+| D11 | Alignment-audit section | ADD | `docs/semantic-audit.md` (this section) | Canonical map, dispositions, boundary checks, and limits recorded. |
+
+Disposition counts: KEEP 3, MERGE 2, MOVE 0, ADD 5, DELETE 1. No runtime rule changed owner or moved between files.
+
+### Cross-domain boundary checks
+
+- Product separation: No Hedging keeps defensive writing, defensive execution, jargon, and semantic fidelity rules. No Overconfident rules or cases are copied into this repository.
+- Independence: `no-overconfident` is absent from `SKILL.md`, `Custom-Instructions-ChatGPT-Web`, `README.md`, and all four references (case-insensitive). Document provenance stays in this maintainer audit. Neither skill requires the other at runtime.
+- Contamination: H01–H30 case IDs and fixture tokens are absent from runtime files; E-case IDs are absent from `tests/cases.md`. `tests/verify.py` enforces both checks.
+- Packaging parity: root files are canonical. `.agents/skills/no-hedging` and `plugins/no-hedging/skills/no-hedging` match the root for `SKILL.md` and all four references; plugin `LICENSE` equals root `LICENSE`; root and plugin icon bytes match the original icon.
+- Research boundary: the researcher-02 verification confirms that new No Overconfident evidence does not change No Hedging conclusions or fill its documented gaps. No Hedging bibliography, research findings, and experimental design keep their domain content.
+- Boundary precision: static checks cover structure, links, metadata, JSON, icon integrity, and byte parity. They do not claim runtime activation or model behavior.
+
+### Verification limits
+
+The static checks pass with PyYAML 6.0.5 and Pillow 13.0.0 in a temporary environment outside the repository; system Python lacks these development imports. OpenCode and Antigravity runtime loading, real plugin marketplace installation, UI behavior, model behavior, controlled experiments, A–H experiments, and cross-model comparisons are NOT RUN. Existing research gaps remain open: original incident artifacts, inaccessible community originals or inherited paper versions, controlled model comparison, and skill efficacy testing. These limits match the historical verification-limits section above.

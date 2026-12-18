@@ -1,6 +1,6 @@
 # opencode-no-hedging
 
-<img src="plugins/no-hedging/assets/icon.webp" alt="No Hedging icon" width="120" />
+<img src="assets/icon.webp" alt="No Hedging icon" width="120" />
 
 [English](#english) | [中文](#中文)
 
@@ -40,14 +40,20 @@ Open **Customize → Plugins → Add → Add plugin marketplace**. Enter `https:
 
 Use the No Hedging skill in a new conversation when you want to apply its rules.
 
+The root `SKILL.md` and four reference files are also mirrored at `.agents/skills/no-hedging` for Antigravity and `plugins/no-hedging/skills/no-hedging` for the Codex plugin package.
+
 ### Plugin maintenance
 
-The root `SKILL.md` and the four files under `references/` are the canonical runtime sources. Synchronize their packaged copies and increment the plugin manifest version in the same commit. Keep `docs/` outside the packaged skill's runtime directory.
+The root `SKILL.md` and the four files under `references/` are the canonical runtime sources. Synchronize the `.agents/skills/no-hedging` and `plugins/no-hedging/skills/no-hedging` copies and increment the plugin manifest version in the same commit. Keep `docs/` outside the packaged skill's runtime directory.
 
 ```bash
+cmp SKILL.md .agents/skills/no-hedging/SKILL.md
+diff -r references .agents/skills/no-hedging/references
 cmp SKILL.md plugins/no-hedging/skills/no-hedging/SKILL.md
 diff -r references plugins/no-hedging/skills/no-hedging/references
 ```
+
+Run `python3 tests/verify.py` with development dependencies `PyYAML` and `Pillow` to check static repository invariants and packaged copies. Current results and limits are in [docs/local-verification.md](docs/local-verification.md).
 
 ## 中文
 
@@ -83,14 +89,20 @@ ChatGPT (Web Chat) 使用 `Custom-Instructions-ChatGPT-Web`，不依赖外部参
 
 在新对话中调用 No Hedging Skill，以应用其规则。
 
+根目录的 `SKILL.md` 与四份参考文件同时镜像到 `.agents/skills/no-hedging`（供 Antigravity 使用）和 `plugins/no-hedging/skills/no-hedging`（供 Codex 插件包使用）。
+
 ### 插件维护
 
-根目录 `SKILL.md` 与 `references/` 中的四份文件为唯一运行时规范来源。修改时，在同一提交中同步插件副本并更新版本号。`docs/` 不进入插件运行时目录。
+根目录 `SKILL.md` 与 `references/` 中的四份文件为唯一运行时规范来源。修改时，在同一提交中同步 `.agents/skills/no-hedging` 与 `plugins/no-hedging/skills/no-hedging` 副本，并更新插件清单版本号。`docs/` 不进入插件运行时目录。
 
 ```bash
+cmp SKILL.md .agents/skills/no-hedging/SKILL.md
+diff -r references .agents/skills/no-hedging/references
 cmp SKILL.md plugins/no-hedging/skills/no-hedging/SKILL.md
 diff -r references plugins/no-hedging/skills/no-hedging/references
 ```
+
+运行 `python3 tests/verify.py`（开发依赖 `PyYAML` 与 `Pillow`），检查仓库静态约束与打包副本。当前结果和限制见 [docs/local-verification.md](docs/local-verification.md)。
 
 ## References
 
